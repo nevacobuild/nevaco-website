@@ -964,3 +964,14 @@
     .flight-end { animation: none !important; }
     .star { animation: none !important; }
   }
+
+/* Mobile: bigger tap areas (about 44px) without changing how links look */
+@media (max-width: 900px) {
+  .text-link, nav.primary.mobile-open a { position: relative; }
+  .text-link::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; bottom: -10px; }
+  nav.primary.mobile-open a::before { content: ""; position: absolute; left: 0; right: 0; top: -9px; bottom: -9px; }
+  .contact-info-list a { min-height: 44px; }
+  .footer-col a { padding: 10px 0; margin-bottom: 0; }
+  .footer-col a.social-link { padding: 12px 0; }
+  .ba-tag { font-size: 12px; }
+}
