@@ -1,0 +1,11 @@
+{
+  "name": "NEVACO BUILD",
+  "short_name": "NEVACO",
+  "icons": [
+    { "src": "android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "theme_color": "#1c1c1d",
+  "background_color": "#faf9f6",
+  "display": "browser"
+}
