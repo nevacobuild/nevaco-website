@@ -975,3 +975,21 @@
   .footer-col a.social-link { padding: 12px 0; }
   .ba-tag { font-size: 12px; }
 }
+
+/* Cookie consent banner */
+#consentBanner {
+  position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 1000;
+  max-width: 720px; margin: 0 auto;
+  display: flex; align-items: center; gap: 18px; flex-wrap: wrap; justify-content: space-between;
+  background: var(--charcoal); color: var(--on-charcoal);
+  padding: 16px 20px; border-radius: 4px; border: 1px solid var(--silver-line);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+}
+#consentBanner p { margin: 0; font-size: 14px; line-height: 1.5; flex: 1 1 320px; color: var(--on-charcoal); }
+#consentBanner a { color: var(--on-charcoal); text-decoration: underline; }
+#consentBanner .consent-actions { display: flex; gap: 10px; flex: none; }
+#consentBanner .btn { padding: 10px 18px; min-height: 44px; }
+#consentBanner .btn-outline { color: var(--on-charcoal); border-color: var(--silver); background: transparent; }
+@media (max-width: 480px) { #consentBanner .consent-actions { width: 100%; } #consentBanner .btn { flex: 1; } }
+#consentBanner .btn-primary { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+#consentBanner .btn-primary:hover { background: #fff; color: var(--ink); }
